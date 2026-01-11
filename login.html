@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | NEON-X</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #050505; color: #ffffff; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); }
+        .neon-text { text-shadow: 0 0 10px rgba(0, 255, 255, 0.5); }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-6">
+    <div class="absolute inset-0 z-0 opacity-10 pointer-events-none overflow-hidden">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-cyan-500 rounded-full blur-[150px]"></div>
+    </div>
+
+    <div class="w-full max-w-md glass border border-white/10 rounded-3xl p-8 z-10">
+        <div class="text-center mb-10">
+            <h1 class="text-3xl font-bold text-cyan-400 neon-text mb-2">NEON-X</h1>
+            <p class="text-gray-400">Welcome back, pioneer.</p>
+        </div>
+
+        <form id="loginForm" class="space-y-6">
+            <div>
+                <label class="block text-sm font-medium text-gray-400 mb-2">Email Address</label>
+                <input type="email" id="email" required class="w-full bg-white/5 border border-white/10 rounded-xl py-3 px-4 focus:outline-none focus:border-cyan-500 transition-all" placeholder="name@example.com">
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-400 mb-2">Password</label>
+                <input type="password" id="password" required class="w-full bg-white/5 border border-white/10 rounded-xl py-3 px-4 focus:outline-none focus:border-cyan-500 transition-all" placeholder="••••••••">
+            </div>
+            <div id="loginError" class="hidden text-red-500 text-sm"></div>
+            <button type="submit" class="w-full bg-cyan-500 hover:bg-cyan-400 text-black font-bold py-4 rounded-xl transition-all">
+                Sign In
+            </button>
+        </form>
+
+        <p class="mt-8 text-center text-gray-400 text-sm">
+            New to the future? <a href="signup.html" class="text-cyan-400 font-bold hover:underline">Join NEON-X</a>
+        </p>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
